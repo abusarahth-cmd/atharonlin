@@ -1,0 +1,14 @@
+{
+  "program": "atharonlin",
+  "updatedAt": "2026-12-23T17:11:09.744Z",
+  "activated": [],
+  "devices": {
+    "SR-06A484D8": {
+      "status": "extend",
+      "days": 5,
+      "extendId": "ext_1798045870475",
+      "note": "عميل قياس الأثر — التوجيه الطلابي",
+      "updatedAt": "2026-12-23T17:11:09.744Z"
+    }
+  }
+}
